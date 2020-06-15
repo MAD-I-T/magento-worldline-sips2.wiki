@@ -1,0 +1,50 @@
+```
+#########################################################################
+#
+#	Pathfile
+#
+#	Liste des fichiers paramètres utilisés par le module de paiement
+#
+#########################################################################
+#
+#
+#-------------------------------------------------------------------------
+# Activation (YES) / Désactivation (NO) du mode DEBUG
+#-------------------------------------------------------------------------
+#
+DEBUG!NO!
+#
+# ------------------------------------------------------------------------
+# Chemin vers le répertoire des logos depuis le web alias  
+# Exemple pour le répertoire www.merchant.com/atos/payment/logo/
+# indiquer:
+# ------------------------------------------------------------------------
+#
+D_LOGO!https://example.com/media/atos_standard/logo/!
+#
+# --------------------------------------------------------------------------
+#  Fichiers paramètres liés à l'api sips paiement	
+# --------------------------------------------------------------------------
+#
+D_PARAM!/var/www/magento/app/code/Madit/Atos/view/res/atos_standard/param/!
+#
+# Fichier des paramètres sips
+#
+F_DEFAULT!D_PARAM!parmcom.014295303911111!
+#
+# Fichier paramètre commercant
+#
+F_PARAM!D_PARAM!parmcom!
+#
+# Certificat du commercant
+#
+F_CERTIFICATE!D_PARAM!certif!
+#
+# Type du certificat
+#
+F_CTYPE!php!
+#
+# --------------------------------------------------------------------------
+# End of file
+# --------------------------------------------------------------------------
+```
